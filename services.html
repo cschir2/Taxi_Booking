@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Book A Taxi</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-taxi"></i>
+                    <span>Book A Taxi</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="services.html" class="nav-link active">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>Comprehensive transportation solutions for all your needs</p>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-overview">
+        <div class="container">
+            <div class="overview-content">
+                <h2>Transportation Solutions for Every Journey</h2>
+                <p>Whether you need a quick ride across town, a reliable airport transfer, or corporate transportation, Book A Taxi offers a complete range of services designed to meet your specific needs. Our professional drivers and modern fleet ensure comfort, safety, and punctuality for every trip.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Services Section -->
+    <section class="main-services">
+        <div class="container">
+            <div class="services-grid">
+                <!-- City Rides -->
+                <div class="service-card featured">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>City Rides</h3>
+                    <p class="service-price">Starting from $8</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Point-to-point transportation</li>
+                        <li><i class="fas fa-check"></i> Real-time tracking</li>
+                        <li><i class="fas fa-check"></i> Multiple payment options</li>
+                        <li><i class="fas fa-check"></i> Professional drivers</li>
+                        <li><i class="fas fa-check"></i> Clean, comfortable vehicles</li>
+                    </ul>
+                    <button class="service-button" onclick="openBookingModal()">Book Now</button>
+                </div>
+
+                <!-- Airport Transfer -->
+                <div class="service-card featured">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Airport Transfer</h3>
+                    <p class="service-price">Starting from $25</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Flight monitoring</li>
+                        <li><i class="fas fa-check"></i> Meet & greet service</li>
+                        <li><i class="fas fa-check"></i> Luggage assistance</li>
+                        <li><i class="fas fa-check"></i> 24/7 availability</li>
+                        <li><i class="fas fa-check"></i> Fixed pricing</li>
+                    </ul>
+                    <button class="service-button" onclick="openBookingModal()">Book Transfer</button>
+                </div>
+
+                <!-- Corporate Travel -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Corporate Travel</h3>
+                    <p class="service-price">Custom Pricing</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Executive vehicles</li>
+                        <li><i class="fas fa-check"></i> Monthly billing</li>
+                        <li><i class="fas fa-check"></i> Priority booking</li>
+                        <li><i class="fas fa-check"></i> Dedicated account manager</li>
+                        <li><i class="fas fa-check"></i> Expense reporting</li>
+                    </ul>
+                    <button class="service-button secondary" onclick="openBookingModal()">Contact Sales</button>
+                </div>
+
+                <!-- Long Distance -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3>Long Distance</h3>
+                    <p class="service-price">Per Mile Rate</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Inter-city travel</li>
+                        <li><i class="fas fa-check"></i> Comfortable seating</li>
+                        <li><i class="fas fa-check"></i> Rest stops included</li>
+                        <li><i class="fas fa-check"></i> Experienced drivers</li>
+                        <li><i class="fas fa-check"></i> Competitive rates</li>
+                    </ul>
+                    <button class="service-button secondary" onclick="openBookingModal()">Get Quote</button>
+                </div>
+
+                <!-- Special Events -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-glass-cheers"></i>
+                    </div>
+                    <h3>Special Events</h3>
+                    <p class="service-price">Custom Packages</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Weddings & parties</li>
+                        <li><i class="fas fa-check"></i> Group transportation</li>
+                        <li><i class="fas fa-check"></i> Luxury vehicles available</li>
+                        <li><i class="fas fa-check"></i> Event coordination</li>
+                        <li><i class="fas fa-check"></i> Special occasion rates</li>
+                    </ul>
+                    <button class="service-button secondary" onclick="openBookingModal()">Plan Event</button>
+                </div>
+
+                <!-- Medical Transport -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plus-circle"></i>
+                    </div>
+                    <h3>Medical Transport</h3>
+                    <p class="service-price">Special Rates</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Hospital appointments</li>
+                        <li><i class="fas fa-check"></i> Wheelchair accessible</li>
+                        <li><i class="fas fa-check"></i> Trained drivers</li>
+                        <li><i class="fas fa-check"></i> Insurance billing</li>
+                        <li><i class="fas fa-check"></i> Gentle handling</li>
+                    </ul>
+                    <button class="service-button secondary" onclick="openBookingModal()">Book Medical</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vehicle Fleet Section -->
+    <section class="fleet-section">
+        <div class="container">
+            <h2>Our Vehicle Fleet</h2>
+            <p class="fleet-intro">Choose from our diverse fleet of well-maintained vehicles to suit your specific needs</p>
+            
+            <div class="fleet-grid">
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Economy</h3>
+                    <p class="vehicle-capacity">Up to 4 passengers</p>
+                    <ul class="vehicle-features">
+                        <li>Air conditioning</li>
+                        <li>GPS tracking</li>
+                        <li>Clean interior</li>
+                        <li>Fuel efficient</li>
+                    </ul>
+                    <p class="vehicle-price">Starting $8</p>
+                </div>
+
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <h3>Comfort</h3>
+                    <p class="vehicle-capacity">Up to 4 passengers</p>
+                    <ul class="vehicle-features">
+                        <li>Premium interior</li>
+                        <li>Extra legroom</li>
+                        <li>Phone chargers</li>
+                        <li>Quiet ride</li>
+                    </ul>
+                    <p class="vehicle-price">Starting $12</p>
+                </div>
+
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <i class="fas fa-shuttle-van"></i>
+                    </div>
+                    <h3>SUV/Van</h3>
+                    <p class="vehicle-capacity">Up to 7 passengers</p>
+                    <ul class="vehicle-features">
+                        <li>Spacious interior</li>
+                        <li>Large luggage space</li>
+                        <li>Group travel</li>
+                        <li>High seating</li>
+                    </ul>
+                    <p class="vehicle-price">Starting $18</p>
+                </div>
+
+                <div class="vehicle-card premium">
+                    <div class="vehicle-image">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Luxury</h3>
+                    <p class="vehicle-capacity">Up to 4 passengers</p>
+                    <ul class="vehicle-features">
+                        <li>Premium vehicles</li>
+                        <li>Leather seats</li>
+                        <li>Professional chauffeur</li>
+                        <li>Complimentary water</li>
+                    </ul>
+                    <p class="vehicle-price">Starting $35</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Areas Section -->
+    <section class="service-areas">
+        <div class="container">
+            <h2>Service Areas</h2>
+            <div class="areas-content">
+                <div class="areas-text">
+                    <h3>We Cover the Entire Metropolitan Area</h3>
+                    <p>Our extensive service network covers all major areas within the city and surrounding suburbs. Whether you're in the downtown core, residential neighborhoods, or business districts, we're ready to serve you.</p>
+                    
+                    <div class="areas-list">
+                        <div class="area-column">
+                            <h4>City Center</h4>
+                            <ul>
+                                <li>Downtown Business District</li>
+                                <li>Financial Quarter</li>
+                                <li>Shopping Centers</li>
+                                <li>Entertainment District</li>
+                            </ul>
+                        </div>
+                        <div class="area-column">
+                            <h4>Residential Areas</h4>
+                            <ul>
+                                <li>North Suburbs</li>
+                                <li>South Neighborhoods</li>
+                                <li>East Residential</li>
+                                <li>West Communities</li>
+                            </ul>
+                        </div>
+                        <div class="area-column">
+                            <h4>Special Locations</h4>
+                            <ul>
+                                <li>Airport Terminals</li>
+                                <li>Train Stations</li>
+                                <li>Hotels & Resorts</li>
+                                <li>University Campuses</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="areas-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>Service Coverage Map</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Information -->
+    <section class="pricing-info">
+        <div class="container">
+            <h2>Transparent Pricing</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Standard Rates</h3>
+                    <ul>
+                        <li>Base fare: $3.50</li>
+                        <li>Per mile: $2.25</li>
+                        <li>Wait time: $0.35/min</li>
+                        <li>No surge pricing</li>
+                    </ul>
+                </div>
+                <div class="pricing-card">
+                    <h3>Airport Transfers</h3>
+                    <ul>
+                        <li>Fixed rates available</li>
+                        <li>No extra fees</li>
+                        <li>Meet & greet included</li>
+                        <li>Flight monitoring free</li>
+                    </ul>
+                </div>
+                <div class="pricing-card">
+                    <h3>Corporate Accounts</h3>
+                    <ul>
+                        <li>Volume discounts</li>
+                        <li>Monthly billing</li>
+                        <li>Detailed reporting</li>
+                        <li>Priority service</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="pricing-note">All prices include taxes. Additional fees may apply for tolls or special requests.</p>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Book Your Ride?</h2>
+            <p>Choose the service that best fits your needs and experience the difference</p>
+            <div class="cta-buttons">
+                <button class="cta-button primary" onclick="openBookingModal()">
+                    <i class="fas fa-taxi"></i>
+                    Book Now
+                </button>
+                <a href="contact.html" class="cta-button secondary">
+                    <i class="fas fa-phone"></i>
+                    Get Quote
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-taxi"></i>
+                        <span>Book A Taxi</span>
+                    </div>
+                    <p>Your trusted transportation partner providing safe, reliable, and comfortable rides.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">City Rides</a></li>
+                        <li><a href="services.html">Airport Transfer</a></li>
+                        <li><a href="services.html">Corporate Travel</a></li>
+                        <li><a href="services.html">Long Distance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@bookatasi.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Transportation St, City, State 12345</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Book A Taxi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Book Your Taxi</h2>
+                <span class="close" onclick="closeBookingModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="bookingModalForm">
+                    <div class="form-group">
+                        <label for="modal-pickup">Pickup Location</label>
+                        <input type="text" id="modal-pickup" name="pickup" placeholder="Enter pickup address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="modal-destination">Destination</label>
+                        <input type="text" id="modal-destination" name="destination" placeholder="Enter destination" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="modal-date">Date</label>
+                            <input type="date" id="modal-date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="modal-time">Time</label>
+                            <input type="time" id="modal-time" name="time" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="modal-passengers">Passengers</label>
+                        <select id="modal-passengers" name="passengers" required>
+                            <option value="">Select passengers</option>
+                            <option value="1">1 Passenger</option>
+                            <option value="2">2 Passengers</option>
+                            <option value="3">3 Passengers</option>
+                            <option value="4">4 Passengers</option>
+                            <option value="5+">5+ Passengers</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="modal-phone">Phone Number</label>
+                        <input type="tel" id="modal-phone" name="phone" placeholder="Your phone number" required>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        <i class="fas fa-check"></i>
+                        Confirm Booking
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
